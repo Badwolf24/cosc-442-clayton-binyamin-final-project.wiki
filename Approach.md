@@ -23,5 +23,5 @@ Security testing is testing that is done to ensure that the application systems 
 ## 5.7 Acceptance Testing
 (Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)
 
-## 5.8 Beta Testing
-(Testing, done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirements. The purpose of beta testing is to detect application faults, failures, and defects.)
+## 5.8 Beta Testing - Opted Out
+Testing, which is done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirement, the purpose of which is to detect application faults, failures, and defects. We opted out of this section because the freeCol open source project is already a beta version. This means it has been released and is open to the public.
