@@ -1,2 +1,2 @@
 # 4.  FEATURES NOT TO BE TESTED
-All features that are not part of the client, the tools, or the will not be tested along with the reasons.)
+All features that are not part of the client, the tools, or the server package will not be tested. Our main goal that we have been progressing toward is to improve the client-side of the code, while eliminating redundancy and issues from the server package and the tools for freeCol. So that we may keep our focus honed on these particular features, we decided not to test any others. 
