@@ -1,14 +1,12 @@
-Welcome to the cosc-442-clayton-binyamin-final-project wiki!
-
-
-
-
-
-
-
-**Software Test Plan **
+**Software Test Plan**
 
 				
+                                             
+
+
+
+
+
                                              Shiraz Binyamin & Rachael Clayton
 
                                             FreeCol: An Open Source Contribution 
