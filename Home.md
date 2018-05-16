@@ -7,27 +7,14 @@
 
 
 
-                                             Shiraz Binyamin & Rachael Clayton
+Shiraz Binyamin & Rachael Clayton
 
-                                            FreeCol: An Open Source Contribution 
+FreeCol: An Open Source Contribution 
 
-                                               Software Quality Assurance Plan
-
-
+Software Quality Assurance Plan
 
 
-
-
-
-
-
-
-
-
-
-
-
-                                              Version: (n)	Date: (05/16/2018)
+Version: (n)	Date: (05/16/2018)
 
 
 
