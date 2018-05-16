@@ -1,2 +1,2 @@
 # 4.  FEATURES NOT TO BE TESTED
-(Identify all features and specific combinations of features that will not be tested along with the reasons.)
+All features that are not part of the client, the tools, or the will not be tested along with the reasons.)
