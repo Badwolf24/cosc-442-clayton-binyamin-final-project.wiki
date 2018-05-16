@@ -3,4 +3,4 @@
 
 
 
-Features being tested: server package(net.sf.freecol.server.ai), client(net.sf.freecol.client) and tools (net.sf.freecol.tools)
+The freeCol project features being tested are as follows: the server package(net.sf.freecol.server.ai), the client(net.sf.freecol.client) and the tools (net.sf.freecol.tools).
