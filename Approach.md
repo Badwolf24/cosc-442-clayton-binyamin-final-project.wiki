@@ -11,9 +11,9 @@
 ## 5.3 Interface Testing 
 (Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)
 	
-## 5.4 Security Testing
-(Testing done to ensure that the application systems control and auditability features of the application are functional.)
-
+## 5.4 Security Testing - Opted Out
+Security testing is testing that is done to ensure that the application systems control and audit-ability features of the application are functional. We Opt-ed out of this section because in the sense of the freeCol open source project, no protected personal information is being shared or stored, and there are no monetary transactions.
+ 
 ## 5.5 Performance Testing
 (Testing done to ensure that that the application performs to customer expectations (response time, availability, portability, and scalability)).
 
