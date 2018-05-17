@@ -2,13 +2,13 @@
 
 The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.
 
-Our goal as a team for this open source project is to successfully examine the code for the freecol game and implement numerous forms of software testing in order to limit redundancy, refine methodology, and eclipse plug-ins to better the project as a whole. I, Rachael Clayton, and my teamate, Shiraz Binyamin, have taken on the responsibilities of documentation and testing respectively. Shiraz is using the following plug-ins: JUNIT, JDepend,  and Google CodePro. These are to testing the base code for the game. Additionally, to improve the software she is implementing FindBugs and Eclipse Memory Analyzer. We are mainly focusing on testing the main class, and the following features within: ******* update******
+Our goal as a team for this open source project is to successfully examine the code for the freecol game and implement numerous forms of software testing in order to limit redundancy and eliminate as many critical bugs as possible. We will achieve this through extensive testing and implementation of eclipse plug-ins to better the project as a whole. I, Rachael Clayton, and my teamate, Shiraz Binyamin, have taken on the responsibilities of documentation and testing respectively. Shiraz is using the following plug-ins: JUNIT, JDepend,  and Google CodePro. These are to test the base code for the game. Additionally, to improve the software she is implementing FindBugs and Eclipse Memory Analyzer. We are mainly focusing on testing the main class, and the following features: the server package, the client, and the tools of the freeCol code.
 
 
 
 ## 1.1 Objectives 
 
-Our project’s objective is to successfully augment the code provided in the packaged freecol download, and implement testing and documentation to better the open source project as a whole. We as a group intend to better the project in some sma,l way, that overall improves the scope of the open source project. Required resources include eclipse IDE, eclipse plug-ins such as UNIT, JDepend,  and Google CodePro, We created a repository in GitHub so that our progress was easy to manage and we each had easy access to the project. 
+Our project’s objective is to successfully augment the code provided in the packaged freecol download, and implement testing and documentation to better the open source project as a whole. We as a group intend to better the project in some small way, that overall improves the scope of the open source project. Required resources include eclipse IDE, eclipse plug-ins such as JUNIT, JDepend,  and Google CodePro, We created a repository in GitHub so that our progress was easy to manage and we each had easy access to the project. 
 
 
 ## 1.2 Testing Strategy 
