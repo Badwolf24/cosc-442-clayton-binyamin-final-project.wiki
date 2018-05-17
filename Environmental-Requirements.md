@@ -1,11 +1,11 @@
 # 8. ENVIRONMENTAL REQUIREMENTS
-	(Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.) 
+(Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.) 
 
 ## 8.1 Hardware
 (Identify the computer hardware and network requirements needed to complete test activities.)
 
 ## 8.2 Software
-(Identify the software requirements needed to complete testing activities.)
+Eclipse IDE, Java, Google CodePro
 
 ## 8.3 Security
 (Identify the testing environment security and asset protection requirements.)
